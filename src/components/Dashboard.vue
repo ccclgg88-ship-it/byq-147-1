@@ -12,6 +12,7 @@ import SeniorityFlow from './SeniorityFlow.vue'
 import RegionMap from './RegionMap.vue'
 import GlobalFilter from './GlobalFilter.vue'
 import SkeletonLoader from './SkeletonLoader.vue'
+import AlertPanel from './AlertPanel.vue'
 
 const store = useDashboardStore()
 const { containerRef } = useDashboardScale()
@@ -57,6 +58,7 @@ onMounted(() => {
         </main>
       </template>
     </div>
+    <AlertPanel />
   </div>
 </template>
 

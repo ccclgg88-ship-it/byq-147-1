@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useDashboardStore } from '@/stores/dashboard'
+import AlertBadge from './AlertBadge.vue'
 
 const store = useDashboardStore()
 
@@ -55,6 +56,7 @@ function exportScreenshot() {
     </div>
 
     <div class="filter-actions">
+      <AlertBadge />
       <button
         :class="['action-btn', { active: store.carouselMode }]"
         @click="store.toggleCarouselMode()"

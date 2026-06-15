@@ -68,3 +68,28 @@ export interface CityDistribution {
   count: number
   employees: Employee[]
 }
+
+export type AlertSeverity = 'high' | 'medium' | 'low'
+
+export type AlertType =
+  | 'monthly_turnover_abnormal'
+  | 'dept_turnover_high'
+  | 'probation_overload'
+  | 'dept_headcount_drop'
+  | 'age_structure_imbalance'
+  | 'city_concentration_risk'
+
+export interface AlertItem {
+  id: string
+  type: AlertType
+  severity: AlertSeverity
+  title: string
+  description: string
+  relatedDeptCode?: string
+  relatedDeptName?: string
+  relatedCity?: string
+  relatedMonth?: string
+  triggerTime: string
+  isRead: boolean
+  data?: Record<string, any>
+}
